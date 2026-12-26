@@ -37,7 +37,7 @@ window.GIS_CONFIG = {
   layers: [
     { id:"admin", group:"Batas Administrasi", name:"Batas Administrasi", type:"geojson", url:"data/vektor/batas_administrasi.geojson", visible:true, style:{color:"#ffe16b",weight:2,fillOpacity:0.02} },
 
-    { id:"flood", group:"hazard", name:"Banjir", type:"shpzip", url:"data/vektor/banjir.zip", visible:false, symbol:"≈", color:"#269bd5" },
+    { id:"flood", group:"hazard", name:"Banjir", type:"shpzip", url:"data/vektor/BahayaBanjirBandang.ggeojson", visible:false, symbol:"≈", color:"#269bd5" },
     { id:"flashflood", group:"hazard", name:"Banjir Bandang", type:"shpzip", url:"data/vektor/banjir_bandang.zip", visible:false, symbol:"≋", color:"#1688c5" },
     { id:"landslide", group:"hazard", name:"Tanah Longsor", type:"geojson", url:"data/vektor/tanah_longsor.geojson", visible:false, symbol:"▲", color:"#936344" },
     { id:"earthquake", group:"hazard", name:"Gempa Bumi", type:"geojson", url:"data/vektor/gempa_bumi.geojson", visible:false, symbol:"⌁", color:"#d85b55" },
